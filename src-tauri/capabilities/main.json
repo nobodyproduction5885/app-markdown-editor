@@ -1,0 +1,16 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "main",
+  "description": "Bundled main window only. No remote origins and no generic fs/shell/plugin permissions.",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "allow-document-commands",
+    "core:event:allow-listen",
+    "core:event:allow-unlisten",
+    "core:window:allow-destroy",
+    "core:window:allow-set-title",
+    "core:window:allow-set-theme"
+  ]
+}

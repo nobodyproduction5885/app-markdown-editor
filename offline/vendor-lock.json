@@ -1,0 +1,116 @@
+{
+  "distribution": "JupyterLab 4.5.3 local installed assets",
+  "purpose": "Companion only; no native acceptance implied",
+  "modules": [
+    15287,
+    22551,
+    27421,
+    32941,
+    37425,
+    40961,
+    41107,
+    44353,
+    48313,
+    49296,
+    54364,
+    56003,
+    57803,
+    62491,
+    65606,
+    69982,
+    74266,
+    7463,
+    75128,
+    79311,
+    88103,
+    91208,
+    96540
+  ],
+  "files": [
+    {
+      "file": "1208.03b1cd7b9f23ade1f01d.js",
+      "bytes": 28595,
+      "sha256": "03b1cd7b9f23ade1f01deb91a5d7a6df52057aa0197fccb5aa29c9e8e92172ba"
+    },
+    {
+      "file": "1423.b6936536b4deed7b0d2a.js",
+      "bytes": 68042,
+      "sha256": "b6936536b4deed7b0d2ab30f21f4af619ba18eb2edf91926cae033e2bfc7f2d6"
+    },
+    {
+      "file": "2491.6a6e20bad35edbc7c167.js",
+      "bytes": 23024,
+      "sha256": "6a6e20bad35edbc7c16767876bab53b61f720773acece49d42e0df3211e52fe4"
+    },
+    {
+      "file": "2941.fa2e47e718724fd996dc.js",
+      "bytes": 29731,
+      "sha256": "fa2e47e718724fd996dc2f12b819b5e839e61b53a106c1fac4a575eeb130a37f"
+    },
+    {
+      "file": "4266.155b468271987c81d948.js",
+      "bytes": 2457,
+      "sha256": "155b468271987c81d9483cb486f700d8e6e1eefefa70f3e193b9572da24c93ed"
+    },
+    {
+      "file": "4353.43b12d53d369a0bea976.js",
+      "bytes": 32138,
+      "sha256": "43b12d53d369a0bea976ae1a01dfbec1a30dc5da8b9e5e226bb86fbd39ade20f"
+    },
+    {
+      "file": "4364.194afbbdabacc831ead4.js",
+      "bytes": 40008,
+      "sha256": "194afbbdabacc831ead49f9905b6b9e60494deae79c16af616f1dda8d3e22b0e"
+    },
+    {
+      "file": "6003.56fcb9350b7d9e41a5c1.js",
+      "bytes": 50788,
+      "sha256": "56fcb9350b7d9e41a5c16609208eace2fe1b25928393d464848f179932cfdec0"
+    },
+    {
+      "file": "6540.51c00e890179a4832552.js",
+      "bytes": 6719,
+      "sha256": "6af644f0b2def8b62db1935a15c97c97cc1c9d0fa1f70af1ffd83a5cca080b61"
+    },
+    {
+      "file": "7425.f1c25f6c8aaec77e8635.js",
+      "bytes": 23502,
+      "sha256": "f1c25f6c8aaec77e863563feac448a9fa4989ac33995ccf8e82eff0734d1d5db"
+    },
+    {
+      "file": "7803.0c8929610218552319bf.js",
+      "bytes": 7464,
+      "sha256": "0c8929610218552319bfbc1f016812441de55d1f0e72db67a7bd0f211f006a90"
+    },
+    {
+      "file": "8103.774d7b61265a4b8c46d7.js",
+      "bytes": 81382,
+      "sha256": "774d7b61265a4b8c46d7573aee5b59922f886c368a06fb6f3534a5cfac8f68d2"
+    },
+    {
+      "file": "8313.485a5b7fc2de51a38589.js",
+      "bytes": 40469,
+      "sha256": "485a5b7fc2de51a3858967a62d6b07f7684b9a218bbe44e168b468ced23c5de8"
+    },
+    {
+      "file": "9296.9b8c752ac527cee6c4b9.js",
+      "bytes": 202091,
+      "sha256": "9b8c752ac527cee6c4b9b3f90de40460f93cc165832e154e8e1c15bc1800d3fb"
+    },
+    {
+      "file": "9311.5a8ce1a4c1d76a69ad6a.js",
+      "bytes": 45808,
+      "sha256": "5a8ce1a4c1d76a69ad6ae40f79391fe3f3df762e07fe640702944ae54c877a87"
+    },
+    {
+      "file": "961.29c067b15a524e556eed.js",
+      "bytes": 135510,
+      "sha256": "4c0e5031d01762064070ac8f272fcb191164fea351f61bdd6477f584ea829b15"
+    },
+    {
+      "file": "9652.a8d2e5854bcae4d40041.js",
+      "bytes": 16411,
+      "sha256": "a8d2e5854bcae4d400416c9284d684dab511227b164e6c061e661852437b375e"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+[[permission]]
+identifier = "allow-document-commands"
+description = "Document handles, native user pickers, bounded recovery, settings and validated links. No generic path or shell access."
+commands.allow = ["new_document", "open_document_dialog", "reload_document", "release_document", "save_document", "check_external_change", "read_preview_asset", "write_recovery", "list_recovery", "discard_recovery", "restore_recovery", "read_settings", "write_settings", "open_external_url", "pending_launch_requests", "open_launch_request"]

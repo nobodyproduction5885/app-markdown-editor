@@ -1,0 +1,52 @@
+{
+  "name": "app-markdown-editor",
+  "version": "0.1.0",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "description": "Local Markdown reader/editor; desktop source candidate plus separately qualified browser companion.",
+  "packageManager": "pnpm@11.22.0",
+  "engines": {
+    "node": ">=24.18.0 <25.0.0",
+    "pnpm": "11.22.0"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 1420 --strictPort",
+    "dev:desktop": "tauri dev",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test:core": "tsc -p tsconfig.core.json && node scripts/run-core-tests.cjs",
+    "audit:source": "node scripts/source-audit.cjs",
+    "build:web": "vite build",
+    "build:companion": "node scripts/build-offline.cjs",
+    "accept:web": "pnpm run build:web && playwright test",
+    "test:native": "cargo test --manifest-path native-core/Cargo.toml --locked",
+    "accept:native": "cargo check --manifest-path src-tauri/Cargo.toml --locked",
+    "validate": "pnpm run audit:source && pnpm run typecheck && pnpm run test:core && pnpm run build:web",
+    "checkpoint": "pnpm run validate && pnpm run accept:web && pnpm run test:native && pnpm run accept:native",
+    "build:desktop": "tauri build --bundles nsis -- --locked"
+  },
+  "dependencies": {
+    "@codemirror/commands": "6.10.1",
+    "@codemirror/lang-markdown": "6.5.0",
+    "@codemirror/language": "6.12.1",
+    "@codemirror/search": "6.6.0",
+    "@codemirror/state": "6.5.4",
+    "@codemirror/view": "6.39.11",
+    "@tauri-apps/api": "2.12.5",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "react-markdown": "^10",
+    "rehype-sanitize": "^6",
+    "remark-gfm": "^4"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@tauri-apps/cli": "2.12.0",
+    "@types/node": "24.13.3",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.4",
+    "@vitejs/plugin-react": "6.1.0",
+    "typescript": "6.0.3",
+    "vite": "8.2.2"
+  }
+}

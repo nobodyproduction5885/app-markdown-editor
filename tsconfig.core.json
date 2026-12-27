@@ -1,0 +1,4 @@
+{
+  "compilerOptions": {"target":"ES2022","module":"CommonJS","moduleResolution":"Bundler","lib":["ES2022","DOM"],"strict":true,"noEmitOnError":true,"outDir":".artifacts/core","rootDir":"src","skipLibCheck":false},
+  "include":["src/document/**/*.ts","src/app/settings.ts","src/app/id.ts","src/preview/policy.ts","src/preview/powershellTokens.ts","src/native/browser.ts","src/native/closeGuard.ts"]
+}
