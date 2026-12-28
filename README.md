@@ -1,24 +1,34 @@
 # Markdown Editor
 
-Write and preview individual Markdown documents locally.
+**Application** · Source under review
 
-## Source overview
+Write and preview single Markdown documents locally with desktop and browser components.
 
-The workspace includes `src/`, `src-tauri/`, `tests/`.
+[Current scope](docs/STATUS.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)
 
-See `package.json`, `src-tauri/Cargo.toml` for dependencies and toolchain settings.
+## Try a small example
 
-This source snapshot is under review. Some assets, datasets and local configuration may be absent. The checks below cover selected components. Full runtime behavior remains unverified.
+Start with [`offline/main.tsx`](offline/main.tsx).
 
-## Local data
+Use a throwaway Markdown file with a heading and a local link. Compare the preview with the saved text, then restore an earlier snapshot. Check each delivery mode separately.
 
-Keep personal workspaces, browser profiles, credentials, backups and exports outside this checkout. Use fictional test inputs. Review changes in a separate copy before sharing. Ignore rules cannot protect tracked files.
+## Scope and data
 
+Desktop and browser components have different storage and file-access paths. Test opening, editing and restoring a disposable document in the selected mode.
 
-## Source checks
+Use fictional inputs in a separate workspace. Keep credentials, personal data, exports and backups outside the checkout.
 
-- Check Rust with cargo check --locked --manifest-path src-tauri/Cargo.toml after preparing any desktop resources. This does not produce an installer.
+## Check the source
+
+Use Node 24.18 or a compatible later 24.x release and `pnpm@11.22.0`. See [package scripts](package.json) for the available checks. Start in a clean checkout at the repository root.
+
+```sh
+pnpm install --frozen-lockfile --ignore-scripts
+pnpm run typecheck
+```
+
+These checks cover selected components. See [validation boundaries](docs/STATUS.md) before using the results to assess a release.
 
 ## License
 
-Source-available evaluation. See the root license file for the applicable terms. Third-party material retains its own terms.
+[Source-available evaluation](LICENSE) applies to the original project material. Third-party components retain their own terms.
